@@ -2,28 +2,29 @@
 
 ### About me
 
-**Currently I am:** A recent graduate from New York University (NYU). I majored in Management of Technology with a concentration in Data Analytics. 
-
-**How I started:**
-My data science journey began in early 2020 when I took my first business analytics class at NYU and was astonished by the stunning possiblities that a seemingly mundane dataset holds. Since that day, I have not looked back and have been constantly working at expanding my knowledge and skillset in this extraordinary field.
+- Data & Analytics Engineer with 3+ years of experience supporting Fortune 500 clients at a $2B+ global
+professional services firm.
+- Strengthened enterprise data quality and integrity across multi-source enterprise datasets, eliminating
+downstream reporting discrepancies and manual reconciliation, by enforcing automated validation pipelines
+and data governance standards.
+- Eliminated multi-hour client reporting delays, achieving instant 24/7 self-service access, by architecting
+automated SQL/Python/Snowflake ETL pipelines and live Power BI dashboards.
 ___
 
-### My skillset 👨‍💻  
+### My skillset
 
-- **Programming languages**: Python, R, SQL
-
-- **Libraries and tools**: Snowflake, WhereScape, NumPy, Pandas, Matplotlib, SQLAlchemy, SQLite, PySpark, scikit-learn, SciPy, PyMongo, Graphviz, dplyr, ggplot2
-
-- **Visualization tool**: Tableau, Power BI
+- **Programming Languages:** Python, SQL, JavaScript
+- **Cloud & Data Engineering:** AWS (S3, Kinesis, Firehose, Lambda, Glue, Redshift, Athena), Snowflake
+- **Databases:** PostgreSQL, MySQL
+- **Tools & DevOps:** Git, GitHub, Docker, Azure DevOps, CI/CD
+- **Data & Analytics:** Data Warehousing, 
 ___
 
-### Find me here 📫
+### Find me here
 
 [LinkedIn](https://www.linkedin.com/in/thisismayanktiwari/)
 
 [Gmail](mailto:mayanktiwari146@gmail.com)
-
-[Tableau Public](https://public.tableau.com/profile/mayank.tiwari1582#!/?newProfile=&activeTab=0)
 
 <!-- ### Hi there 👋
 
